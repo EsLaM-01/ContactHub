@@ -1,0 +1,197 @@
+html {
+  scrollbar-width: thin;
+  scrollbar-color: #ffdbd3 transparent;
+}
+body {
+  background-color: #f7f9fd;
+}
+
+:root {
+  --bg-purple-g: linear-gradient(to right, #7f22fe 5%, #4f39f6);
+  --color-purple-100: #4f39f6;
+}
+img {
+  width: 100%;
+  object-fit: cover;
+}
+.fs-14 {
+  font-size: 0.875rem;
+}
+.fs-20 {
+  font-size: 1.25rem;
+}
+.fs-25 {
+  font-size: 1.5rem;
+}
+.fs-10 {
+  font-size: 0.75rem;
+}
+
+.cursor {
+  cursor: pointer;
+}
+
+.circle-40 {
+  width: 40px;
+  height: 40px;
+}
+.circle-30 {
+  width: 30px;
+  height: 30px;
+}
+.circle-25 {
+  width: 25px;
+  height: 25px;
+}
+.circle-80 {
+  width: 80px;
+  height: 80px;
+}
+.bg-purple-100 {
+  background-color: #f5f3ff;
+}
+.bg-purple-100:hover {
+  background-color: #ede9fe;
+}
+.bg-succes {
+  background-color: #ecfdf5;
+}
+.bg-succes:hover {
+  background-color: #d0fae5;
+}
+.bg-warning:hover {
+  background-color: #f4ff9698 !important;
+}
+.color-purple-100 {
+  color: var(--color-purple-100);
+}
+span:hover i.fa-trash {
+  color: #e41a1a !important;
+}
+span:hover i.fa-pen {
+  color: #7f22fe !important;
+}
+.circle {
+  width: 50px;
+  height: 50px;
+}
+.bg-purple-g {
+  background: var(--bg-purple-g) !important;
+}
+.boreder-tr {
+  border-color: transparent !important;
+}
+.h76 {
+  height: 76px;
+}
+.mt-h76 {
+  margin-top: 76px;
+}
+button.boreder-tr {
+  transition: 0.3s;
+}
+button.bg-purple-g:hover {
+  box-shadow: 0 10px 15px rgba(138, 92, 246, 0.363);
+  transform: translateY(-3px);
+}
+.transition-3 {
+  transition: 0.3s;
+}
+.shadow-sm:hover {
+  box-shadow: 0 0.3rem 0.3rem rgba(0, 0, 0, 0.175) !important;
+}
+.primary-shadow {
+  box-shadow: 0 0.5rem 1rem rgba(13, 110, 253, 0.25);
+}
+.danger-shadow {
+  box-shadow: 0 0.5rem 1rem rgba(220, 53, 69, 0.25);
+}
+
+.warning-shadow {
+  box-shadow: 0 10px 25px rgba(254, 154, 0, 0.25);
+  background: linear-gradient(
+    to bottom right,
+    #ffd07a 0%,
+    #fe9a00 100%
+  ) !important;
+}
+.form-control:focus,
+.form-select:focus {
+  outline: none;
+  border-color: #7f22fe;
+  box-shadow: 0 0 0 2px #4f39f65b;
+}
+.form-check label:hover span.text-secondary {
+  color: #333 !important;
+}
+.form-check-input:hover {
+  border-color: #333 !important;
+}
+.h-150 {
+  min-height: 200px;
+}
+
+/* Desktop */
+
+@media (min-width: 768px) {
+  .fs-13 {
+    font-size: 0.7rem;
+  }
+  .fa-xl {
+    font-size: 0.99rem;
+  }
+  main .fs-20 {
+    font-size: 1.5rem;
+  }
+}
+@media (min-width: 992px) {
+}
+
+.contact-modal {
+  width: 620px;
+  border: none;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.15);
+}
+
+.modal-dialog {
+  max-width: 620px;
+}
+
+.modal-backdrop.show {
+  opacity: 0.35;
+  backdrop-filter: blur(6px);
+}
+
+.modal-header {
+  padding: 22px 24px;
+}
+
+.modal-body {
+  padding: 28px;
+}
+
+.avatar-circle {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+  color: #fff;
+
+  background: linear-gradient(to bottom right, #5ca4ff, #0d6efd);
+}
+
+.form-control,
+.form-select {
+  height: 48px;
+  border-radius: 12px;
+}
+
+textarea.form-control {
+  height: 110px;
+  resize: none;
+}
